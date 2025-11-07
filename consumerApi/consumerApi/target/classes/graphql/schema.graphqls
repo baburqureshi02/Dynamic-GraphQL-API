@@ -1,0 +1,23 @@
+input CustomerSearchCriteria {
+  ucicId: ID
+  firstName: String
+  lastName: String
+  phoneNumber: String
+  email: String
+  gender: String
+}
+
+
+type Query {
+  findCustomers(criteria: CustomerSearchCriteria!): [Customer]
+}
+
+type Customer {
+  ucicId: ID!
+  firstName: String
+  lastName: String
+  phoneNumber: String
+  email: String
+  gender: String
+  fatherName: String
+}

@@ -1,0 +1,11 @@
+com\consumer\consumerApi\controller\ConsumerApiController.class
+com\consumer\consumerApi\entity\ChannelTemplate.class
+com\consumer\consumerApi\dto\ChannelTemplateDto.class
+com\consumer\consumerApi\ConsumerApiApplication.class
+com\consumer\consumerApi\entity\Customer.class
+com\consumer\consumerApi\service\TemplateAdminService.class
+com\consumer\consumerApi\controller\TemplateAdminController.class
+com\consumer\consumerApi\service\DynamicGraphQLService.class
+com\consumer\consumerApi\repository\CustomerRepository.class
+com\consumer\consumerApi\repository\ChannelTemplateRepository.class
+com\consumer\consumerApi\controller\CustomerDataFetcher.class

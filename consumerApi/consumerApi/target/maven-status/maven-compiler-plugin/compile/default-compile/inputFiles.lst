@@ -1,0 +1,11 @@
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\ConsumerApiApplication.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\controller\ConsumerApiController.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\controller\CustomerDataFetcher.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\controller\TemplateAdminController.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\dto\ChannelTemplateDto.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\entity\ChannelTemplate.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\entity\Customer.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\repository\ChannelTemplateRepository.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\repository\CustomerRepository.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\service\DynamicGraphQLService.java
+C:\Users\lenovo-pf482xdp\Downloads\consumerApi\consumerApi\src\main\java\com\consumer\consumerApi\service\TemplateAdminService.java
